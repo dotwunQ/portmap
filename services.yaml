@@ -1,0 +1,8 @@
+# Custom port -> service name overrides for portmap
+# Add your own services here
+
+# Examples:
+# 8096: "Jellyfin"
+# 8123: "Home Assistant"
+# 32400: "Plex"
+# 9000: "Portainer"
